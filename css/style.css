@@ -1,0 +1,571 @@
+/* Create the mixin (usually in a separate .scss file) */
+* {
+  box-sizing: border-box;
+}
+
+body {
+  background: #000;
+  font-family: "Roboto", sans-serif;
+  margin: 0;
+  padding: 0;
+}
+
+a {
+  text-decoration: none;
+  transition: 0.3s;
+}
+
+h1, h2, h3, h4, h5, h6, p {
+  margin: 0;
+}
+
+ul, ol {
+  margin: 0;
+  padding: 0;
+}
+
+.table {
+  display: table;
+  height: 100%;
+  width: 100%;
+  table-layout: fixed;
+}
+
+.table-cell {
+  display: table-cell;
+  vertical-align: middle;
+}
+
+.container {
+  float: left;
+  width: 100%;
+  padding-left: 20px;
+  padding-right: 20px;
+}
+
+.row {
+  max-width: 1480px;
+  margin: 0 auto;
+}
+
+h1 {
+  font-size: 64px;
+  line-height: 70px;
+  text-transform: uppercase;
+  font-weight: 900;
+  color: #ffffff;
+}
+@media only screen and (max-width: 1080px) {
+  h1 {
+    font-size: 43px;
+    line-height: 60px;
+    text-transform: uppercase;
+    font-weight: 900;
+    color: #ffffff;
+  }
+}
+
+nav#menu {
+  display: none;
+}
+
+.mobile-menu {
+  display: none;
+}
+
+/*header-section start*/
+header {
+  margin-top: 64px;
+  background: #ffffff;
+  padding-left: 30px;
+}
+@media only screen and (max-width: 1080px) {
+  header {
+    padding-left: 15px;
+  }
+}
+header .left {
+  float: left;
+}
+header .left .logo {
+  display: table-cell;
+  vertical-align: middle;
+  position: relative;
+  z-index: 1;
+}
+@media only screen and (max-width: 1024px) {
+  header .left .logo img {
+    width: 80px;
+  }
+}
+header .left .logo a {
+  display: inline-block;
+}
+header .left nav {
+  display: table-cell;
+  vertical-align: middle;
+  padding-left: 30px;
+}
+@media only screen and (max-width: 1080px) {
+  header .left nav {
+    padding-left: 12px;
+  }
+}
+header .left nav ul {
+  list-style: none;
+}
+header .left nav ul li {
+  display: inline-block;
+  margin-left: 20px;
+}
+@media only screen and (max-width: 1080px) {
+  header .left nav ul li {
+    margin-left: 12px;
+  }
+}
+header .left nav ul:first-child {
+  margin-left: 0;
+}
+header .left nav ul a {
+  font-size: 15px;
+  line-height: 17px;
+  text-transform: uppercase;
+  font-weight: 500;
+  color: #261817;
+}
+header .left nav ul a:hover {
+  color: #B8DDE3;
+}
+header .right {
+  float: right;
+  padding-top: 22px;
+}
+@media only screen and (max-width: 1024px) {
+  header .right {
+    padding-top: 10px;
+  }
+}
+header .right .fl {
+  display: flex;
+  gap: 20px;
+  justify-content: space-between;
+  align-items: center;
+}
+@media only screen and (max-width: 1080px) {
+  header .right .fl {
+    gap: 10px;
+  }
+}
+header .right .fl .location a {
+  display: inline-block;
+  font-size: 15px;
+  line-height: 17px;
+  text-transform: uppercase;
+  font-weight: 500;
+  color: #261817;
+}
+header .right .fl .srevice {
+  display: flex;
+  gap: 10px;
+  justify-content: space-between;
+  align-items: center;
+  border-left: 1px solid #B8DDE3;
+  padding-left: 10px;
+}
+header .right .fl .srevice a {
+  display: inline-block;
+}
+header .right .fl .srevice a i {
+  font-size: 20px;
+  line-height: 22px;
+  color: #261817;
+}
+header .right .fl .srevice span {
+  display: block;
+}
+header .right .fl .srevice span a {
+  display: block;
+}
+header .right .fl .side {
+  display: flex;
+  gap: 0;
+  justify-content: space-between;
+  align-items: center;
+}
+header .right .fl .side .text {
+  max-width: 150px;
+  width: 100%;
+  margin: 0 auto;
+}
+@media only screen and (max-width: 1080px) {
+  header .right .fl .side .text {
+    width: 90px;
+  }
+}
+header .right .fl .side .text input[type=text] {
+  font-size: 16px;
+  line-height: 18px;
+  color: #261817;
+  text-transform: uppercase;
+  font-weight: 600;
+  background: #B8DDE3;
+  height: 64px;
+  width: 100%;
+  border: 0;
+  text-align: center;
+  transition: 0.3s;
+}
+header .right .fl .side .text input[type=text]:hover {
+  background: #000;
+  color: #ffffff;
+}
+header .right .fl .side .submit {
+  max-width: 150px;
+  width: 100%;
+  margin: 0 auto;
+}
+@media only screen and (max-width: 1080px) {
+  header .right .fl .side .submit {
+    width: 90px;
+  }
+}
+header .right .fl .side .submit input[type=submit] {
+  font-size: 16px;
+  line-height: 18px;
+  color: #ffffff;
+  text-transform: uppercase;
+  font-weight: 600;
+  background: black;
+  height: 64px;
+  width: 100%;
+  border: 0;
+  text-align: center;
+  transition: 0.3s;
+}
+header .right .fl .side .submit input[type=submit]:hover {
+  background: #B8DDE3;
+  color: #000;
+}
+
+/*banner-section start*/
+.banner-section {
+  background: url(../image/banner.png) top center;
+  height: 627px;
+  background-size: cover;
+  margin-top: -26px;
+}
+@media only screen and (max-width: 1024px) {
+  .banner-section {
+    padding-top: 60px;
+    padding-bottom: 60px;
+    height: 430px;
+  }
+}
+.banner-section .row {
+  height: 100%;
+}
+.banner-section .max {
+  display: table-cell;
+  vertical-align: middle;
+}
+.banner-section .max .flex {
+  display: flex;
+  gap: 20px;
+  justify-content: space-between;
+  align-items: center;
+}
+.banner-section .max .flex .text {
+  width: 65%;
+}
+.banner-section .max .flex .text h1 span {
+  font-size: 64px;
+  line-height: 70px;
+  text-transform: uppercase;
+  font-weight: 900;
+  color: #000;
+  background: #B8DDE3;
+  padding-left: 10px;
+}
+@media only screen and (max-width: 1080px) {
+  .banner-section .max .flex .text h1 span {
+    font-size: 43px;
+    line-height: 60px;
+    text-transform: uppercase;
+    font-weight: 900;
+    color: #000;
+  }
+}
+.banner-section .max .flex .text h1 span:last-child {
+  font-size: 64px;
+  line-height: 70px;
+  text-transform: uppercase;
+  font-weight: 900;
+  color: #B8DDE3;
+  background: #000;
+}
+@media only screen and (max-width: 1080px) {
+  .banner-section .max .flex .text h1 span:last-child {
+    font-size: 43px;
+    line-height: 60px;
+    text-transform: uppercase;
+    font-weight: 900;
+    color: #B8DDE3;
+  }
+}
+.banner-section .max .flex .text h2 {
+  font-size: 24px;
+  line-height: 30px;
+  text-transform: capitalize;
+  font-weight: 700;
+  color: #ffffff;
+}
+.banner-section .max .flex .text p {
+  font-size: 21px;
+  line-height: 30px;
+  text-transform: none;
+  font-weight: 500;
+  color: #ffffff;
+  max-width: 594px;
+  width: 100%;
+  margin: 15px auto 0 0;
+}
+.banner-section .max .flex .track {
+  width: 35%;
+}
+.banner-section .max .flex .track .sm-box {
+  max-width: 464px;
+  width: 100%;
+  margin: 0 auto;
+  background: #ffffff;
+  padding: 20px 15px;
+}
+.banner-section .max .flex .track .sm-box h2 {
+  font-size: 21px;
+  line-height: 30px;
+  text-transform: uppercase;
+  font-weight: 500;
+  color: #5D8EAA;
+}
+.banner-section .max .flex .track .sm-box .flex {
+  display: flex;
+  gap: 20px;
+  justify-content: normal;
+  align-items: center;
+}
+@media only screen and (max-width: 1080px) {
+  .banner-section .max .flex .track .sm-box .flex {
+    gap: 5px;
+  }
+}
+.banner-section .max .flex .track .sm-box .flex .group {
+  margin-top: 20px;
+}
+.banner-section .max .flex .track .sm-box .tx i {
+  color: #B8DDE3;
+  position: relative;
+  top: 31px;
+  font-size: 21px;
+  line-height: 23px;
+}
+.banner-section .max .flex .track .sm-box .tx input[type=text] {
+  border: 0;
+  font-size: 15px;
+  line-height: 17px;
+  font-weight: 400;
+  border-bottom: 2px solid #B8DDE3;
+  width: 100%;
+  padding: 0 30px;
+  height: 45px;
+}
+.banner-section .max .flex .track .sm-box .btn {
+  margin-top: 15px;
+}
+.banner-section .max .flex .track .sm-box .btn input[type=submit] {
+  width: 100%;
+  border: 0;
+  height: 51px;
+  background: #B8DDE3;
+  font-size: 16px;
+  line-height: 18px;
+  color: #261817;
+  text-transform: uppercase;
+  cursor: pointer;
+  transition: 0.3s;
+}
+.banner-section .max .flex .track .sm-box .btn input[type=submit]:hover {
+  background: #000;
+  color: #ffffff;
+}
+
+/*-section-two start*/
+.section-two {
+  padding-top: 25px;
+  padding-bottom: 80px;
+  background: #ffffff;
+}
+@media only screen and (max-width: 1024px) {
+  .section-two {
+    padding-top: 60px;
+    padding-bottom: 60px;
+  }
+}
+.section-two:after {
+  content: "";
+  background: url(../movin.png);
+  display: block;
+  height: 126px;
+  width: 321px;
+}
+@media only screen and (max-width: 1024px) {
+  .section-two:after {
+    display: none;
+  }
+}
+.section-two .tabs ul {
+  list-style: none;
+  display: flex;
+  gap: 230px;
+  justify-content: space-between;
+  align-items: center;
+}
+@media only screen and (max-width: 1080px) {
+  .section-two .tabs ul {
+    display: flex;
+    gap: 100px;
+    justify-content: space-between;
+    align-items: center;
+  }
+}
+@media only screen and (max-width: 1024px) {
+  .section-two .tabs ul {
+    display: flex;
+    gap: 20px;
+    justify-content: space-between;
+    align-items: center;
+  }
+}
+.section-two .tabs ul li {
+  display: inline-block;
+  margin-left: 25px;
+}
+.section-two .tabs ul li:first-child {
+  margin-left: 0;
+}
+.section-two .tabs ul li a i {
+  font-size: 25px;
+  line-height: 27px;
+  color: #000;
+}
+.section-two .tabs ul li a span {
+  font-size: 16px;
+  line-height: 18px;
+  text-transform: none;
+  font-weight: 500;
+  color: #261817;
+}
+.section-two .tab-content h2 {
+  font-size: 35px;
+  line-height: 45px;
+  text-transform: none;
+  font-weight: 900;
+  color: #000;
+  max-width: 945px;
+  width: 100%;
+  margin: 30px auto 0;
+}
+.section-two .tab-content .know {
+  max-width: 716px;
+  width: 100%;
+  margin: 50px auto 0;
+}
+.section-two .tab-content .know p {
+  font-size: 21px;
+  line-height: 27px;
+  text-transform: none;
+  font-weight: 400;
+  color: rgba(38, 24, 23, 0.6588235294);
+  max-width: 716px;
+  width: 100%;
+  margin: 50px auto 0;
+}
+.section-two .tab-content .know a {
+  display: inline-block;
+  font-size: 16px;
+  line-height: 18px;
+  text-transform: uppercase;
+  font-weight: 600;
+  color: #261817;
+  padding: 15px 40px;
+  border: 1px solid #B8DDE3;
+  margin-top: 30px;
+}
+.section-two .tab-content .know a:hover {
+  background: #000;
+  color: #ffffff;
+}
+
+/*section-three start*/
+.section-three {
+  padding-top: 80px;
+  padding-bottom: 80px;
+  background: #ffffff;
+}
+@media only screen and (max-width: 1024px) {
+  .section-three {
+    padding-top: 60px;
+    padding-bottom: 60px;
+  }
+}
+.section-three .flex {
+  display: flex;
+  gap: 20px;
+  justify-content: space-between;
+  align-items: center;
+}
+.section-three .flex:last-child {
+  gap: 5px;
+  justify-content: normal;
+  margin-top: 50px;
+}
+.section-three .flex .box {
+  width: 25%;
+  border-left: 2px solid #B8DDE3;
+  padding-left: 20px;
+}
+.section-three .flex .box span {
+  font-size: 50px;
+  line-height: 60px;
+  text-transform: none;
+  font-weight: 300;
+  color: #261817;
+}
+@media only screen and (max-width: 1024px) {
+  .section-three .flex .box span {
+    font-size: 40px;
+    line-height: 42px;
+    text-transform: none;
+    font-weight: 300;
+    color: #261817;
+  }
+}
+.section-three .flex .box span:after {
+  content: "+";
+  display: inline-block;
+}
+.section-three .flex .box p {
+  margin-top: 15px;
+  font-size: 16px;
+  line-height: 20px;
+  text-transform: uppercase;
+  font-weight: 500;
+  color: #B8DDE3;
+}
+.section-three .flex .box a {
+  display: inline-block;
+  margin-top: 10px;
+}
+.section-three .flex .box a i {
+  font-size: 60px;
+  line-height: 70px;
+  color: #B8DDE3;
+}

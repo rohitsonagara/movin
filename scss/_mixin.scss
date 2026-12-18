@@ -1,0 +1,66 @@
+@use "variable" as vars;
+
+
+@mixin padding($pt:80px,$pb:80px){
+	padding-top: $pt;
+	padding-bottom: $pb;
+}
+@mixin text($fz:24px,$ln:30px,$tr:capiti){
+	font-size: $fz;
+	line-height: $ln;
+	text-transform: $tf;
+	font-weight: $fw;
+	color: $co;
+}
+@mixin small($fz:15px,$ln:17px,$tf:uppercase,$fw:500,$co:vars.$black-two){
+	font-size: $fz;
+	line-height: $ln;
+	text-transform: $tf;
+	font-weight: $fw;
+	color: $co;
+}
+@mixin flex($d:flex,$g:20px,$jc:space-between,$c:center){
+	display: $d;
+	gap: $g;
+	justify-content: $jc;
+	align-items: $c;
+}
+@mixin input($fs:16px,$ln:18px,$co:vars.$black-two,$tf:uppercase,$fw:600,$bg:vars.$border,$h:64px,$w:100%,$br:0){
+	font-size: $fs;
+	line-height: $ln;
+	color: $co;
+	text-transform: $tf;
+	font-weight: $fw;
+	background: $bg;
+	height: $h;
+	width: $w;
+	border: $br;
+
+}
+
+
+$screen-xs-max: 320px;
+$screen-sm-max: 768px;
+$screen-md-max: 980px;
+$screen-lg-max: 1024px;
+$screen-xxs-max: 1080px;
+
+
+/* Create the mixin (usually in a separate .scss file) */
+@mixin breakpoint($media) {
+  @if $media == xs {
+    @media only screen and (max-width: $screen-xs-max) { @content; }
+  }
+  @else if $media == sm {
+    @media only screen and (max-width: $screen-sm-max) { @content; }
+  }
+  @else if $media == md {
+    @media only screen and (max-width: $screen-md-max) { @content; }
+  }
+  @else if $media == lg {
+    @media only screen and (max-width: $screen-lg-max) { @content; }
+  }
+  @else if $media == xxs {
+    @media only screen and (max-width: $screen-xxs-max) { @content; }
+  }
+}

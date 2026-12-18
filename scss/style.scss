@@ -1,0 +1,520 @@
+@use "variable" as vars;
+@use "mixin" as mix;
+
+*{
+	box-sizing: border-box;
+}
+body{
+background: vars.$black;
+ font-family: "Roboto", sans-serif;
+margin: 0;
+padding: 0;
+}
+a{
+	text-decoration: none;
+	transition: 0.3s;
+}
+h1,h2,h3,h4,h5,h6,p{
+	margin: 0;
+}
+ul,ol{
+	margin: 0;
+	padding: 0;
+}
+.table{
+	display: table;
+	height: 100%;
+	width: 100%;
+	table-layout: fixed;
+}
+.table-cell{
+	display: table-cell;
+	vertical-align: middle;
+}
+
+.container{
+	float: left;
+	width: 100%;
+	padding-left: 20px;
+	padding-right: 20px;
+}
+.row{
+	max-width: 1480px;
+	margin: 0 auto;
+}
+h1{
+	@include mix.small($fz:64px,$ln:70px,$fw:900,$co:vars.$white);
+
+	@include mix.breakpoint(xxs){
+		@include mix.small($fz:43px,$ln:60px,$fw:900,$co:vars.$white);
+	}
+}
+nav#menu{
+	display: none;
+}
+.mobile-menu{
+	display: none;
+}
+/*header-section start*/
+
+header{
+	margin-top: 64px;
+	background: vars.$white;
+	padding-left: 30px;
+	 @include mix.breakpoint(xxs) {
+    padding-left: 15px;
+  }
+
+	.left{
+		float: left;
+
+
+		.logo{
+	display: table-cell;
+	vertical-align: middle;
+	position: relative;
+	z-index: 1;
+
+	img{
+		@include mix.breakpoint(lg){
+			width: 80px;
+		}
+	}
+
+	a{
+		display: inline-block;
+	}
+}
+   nav{
+   	display: table-cell;
+   	vertical-align: middle;
+   	padding-left: 30px;
+
+         @include mix.breakpoint(xxs) {
+    padding-left: 12px;
+  }
+
+   	ul{
+   		list-style: none;
+
+   		li{
+   			display: inline-block;
+   			margin-left: 20px;
+
+   			 @include mix.breakpoint(xxs) {
+   			 	   margin-left: 12px;
+              }
+  
+ 
+  }
+   			&:first-child{
+   				margin-left: 0;
+   			}
+
+   			 a{
+   			 	@include mix.small;
+
+   			 	&:hover{
+   			 		color: vars.$border;
+   			 	}
+   			 }
+   		}
+
+
+   	}
+   }
+
+   .right{
+		float: right;
+        padding-top: 22px;
+
+
+          @include mix.breakpoint(lg){
+          	padding-top: 10px;
+          }
+		.fl{
+			@include mix.flex;
+
+			 @include mix.breakpoint(xxs) {
+			 	gap: 10px;
+          }
+
+
+		.location{
+
+			a{
+				display: inline-block;
+				@include mix.small;
+			}
+		}
+
+		.srevice{
+		@include mix.flex($g:10px);
+		   border-left: 1px solid vars.$border;
+		   padding-left: 10px;
+	             a{
+	             	display: inline-block;
+
+	             	i{
+	             		font-size: 20px;
+	             		line-height: 22px;
+	             		color: vars.$black-two;
+	             	}
+	             }
+
+	             span{
+	             	display: block;
+
+	             	a{
+	             		display: block;
+	             	}
+	             }
+		}
+
+		.side{
+			@include mix.flex($g:0);
+		
+
+			.text{
+				max-width: 150px;
+				width: 100%;
+				margin: 0 auto;
+
+				 @include mix.breakpoint(xxs) {
+               width: 90px;
+              }
+
+				input[type="text"]{
+
+					@include mix.input;
+					text-align: center;
+					transition: 0.3s;
+
+					&:hover{
+						background: vars.$black;
+						color: vars.$white;
+					}
+				}
+			}
+			.submit{
+				max-width: 150px;
+				width: 100%;
+				margin: 0 auto;
+
+				 @include mix.breakpoint(xxs) {
+               width: 90px;
+              }
+
+				input[type="submit"]{
+
+					@include mix.input($bg:black,$co:vars.$white);
+					text-align: center;
+					transition: 0.3s;
+
+					&:hover{
+						background: vars.$border;
+						color: vars.$black;
+					}
+				}
+
+			}
+		}
+
+	}
+
+		}	
+
+	}
+
+	
+
+
+
+
+/*banner-section start*/
+
+.banner-section{
+	background: url(../image/banner.png) top center;
+	height: 627px;
+	background-size: cover;
+	margin-top: -26px;
+
+
+          @include mix.breakpoint(lg){
+        @include mix.padding($pt:60px,$pb:60px);
+        height: 430px;
+          }
+
+
+	.row{
+		height: 100%;
+	}
+	.max {
+    display: table-cell;
+    vertical-align: middle;
+
+    .flex{
+    	@include mix.flex;
+    
+
+	.text{
+		width: 65%;
+		h1{
+			span{
+				@include mix.small($fz:64px,$ln:70px,$fw:900,$co:vars.$black);
+				background: vars.$border;
+				padding-left: 10px;
+
+			
+	@include mix.breakpoint(xxs){
+		@include mix.small($fz:43px,$ln:60px,$fw:900,$co:vars.$black);
+	}
+
+				&:last-child{
+						@include mix.small($fz:64px,$ln:70px,$fw:900,$co:vars.$border);
+						background: vars.$black;
+						@include mix.breakpoint(xxs){
+		@include mix.small($fz:43px,$ln:60px,$fw:900,$co:vars.$border);
+	}
+
+				}
+			}
+		}
+
+		h2{
+			@include mix.small($fz:24px,$ln:30px,$tf:capitalize,$fw:700,$co:vars.$white);
+		}
+     p{
+     	@include mix.small($fz:21px,$ln:30px,$tf:none,$fw:500,$co:vars.$white);
+     	max-width: 594px;
+     	width: 100%;
+     	margin: 15px auto 0 0;
+     }
+
+	}
+
+	.track{
+		width: 35%;
+
+		.sm-box{
+			max-width: 464px;
+			width: 100%;
+			margin: 0 auto;
+          background: vars.$white;
+         padding: 20px 15px;
+			h2{
+				@include mix.small($fz:21px,$ln:30px,$tf:uppercase,$fw:500,$co:vars.$text);
+			}
+
+			.flex{
+				@include mix.flex($jc:normal);
+				@include mix.breakpoint(xxs){
+					gap: 5px;
+				}
+
+				.group{
+					margin-top: 20px;
+			}
+
+			}
+			.tx{
+				i{
+					color: vars.$border;
+					position: relative;
+					top: 31px;
+					font-size: 21px;
+					line-height: 23px;
+				}
+			
+
+			input[type="text"]{
+						border: 0;
+						font-size: 15px;
+						line-height: 17px;
+						font-weight: 400;
+						border-bottom: 2px solid vars.$border;
+						width: 100%;
+						padding: 0 30px;
+						height: 45px;
+					}
+					}
+					.btn{
+						margin-top: 15px;
+
+						input[type="submit"]{
+							width: 100%;
+							border: 0;
+							height: 51px;
+							background: vars.$border;
+							font-size: 16px;
+							line-height: 18px;
+							color: vars.$black-two;
+							text-transform: uppercase;
+							cursor: pointer;
+							transition: 0.3s;
+
+							&:hover{
+								background: vars.$black;
+								color: vars.$white;
+
+							}
+						}
+					}
+		}
+	}
+}
+}
+
+}
+
+/*-section-two start*/
+
+.section-two{
+	@include mix.padding($pt:25px);
+	background: vars.$white;
+
+	@include mix.breakpoint(lg){
+		@include mix.padding(60px,60px)
+	}
+
+	&:after{
+		content: "";
+		background: url(../movin.png)	;
+		display: block;
+		height: 126px;
+		width: 321px;
+
+		@include mix.breakpoint(lg){
+		 display: none;
+	}
+	}
+
+	.tabs{
+
+		ul{
+			list-style: none;
+			@include mix.flex($g:230px);
+			 @include mix.breakpoint(xxs) {
+              	@include mix.flex($g:100px);
+              }
+              @include mix.breakpoint(lg){
+              	@include mix.flex($g:20px)
+              }
+
+			li{
+				display: inline-block;
+				margin-left: 25px;
+				&:first-child{
+					margin-left: 0;
+				}
+
+				a{
+					i{
+                    font-size: 25px;
+                    line-height: 27px;
+                    color: vars.$black;
+					}
+
+						span{
+							@include mix.small($fz:16px,$ln:18px,$tf:none,$fw:500,$co:vars.$black-two);
+						}
+						
+				}
+			}
+		}
+	}
+
+	.tab-content{
+
+		h2{
+
+			@include mix.small($fz:35px,$ln:45px,$tf:none,$fw:900,$co:vars.$black);
+			max-width: 945px;
+			width: 100%;
+			margin: 30px auto 0; 
+		}
+
+
+	
+
+		.know{
+		max-width: 716px;
+			width: 100%;
+				margin: 50px auto 0; 
+
+				p{
+			@include mix.small($fz:21px,$ln:27px,$tf:none,$fw:400,$co:vars.$text-two);
+				max-width: 716px;
+			width: 100%;
+				margin: 50px auto 0; 
+
+		}
+
+			a{
+				display: inline-block;
+				@include mix.small($fz:16px,$ln:18px,$tf:uppercase,$fw:600,$co:vars.$black-two);
+				padding: 15px 40px;
+				border: 1px solid vars.$border;
+				margin-top: 30px;
+
+				&:hover{
+					background: vars.$black;
+					color: vars.$white;
+				}
+			}
+		}
+	}
+}
+
+/*section-three start*/
+
+.section-three{
+	@include mix.padding;
+	background: vars.$white;
+@include mix.breakpoint(lg){
+		@include mix.padding(60px,60px)
+	}
+	.flex{
+		@include mix.flex;
+		&:last-child{
+			gap: 5px;
+			justify-content: normal;
+			margin-top: 50px;
+		}
+
+		.box{
+			width: 25%;
+			border-left: 2px solid vars.$border;
+			padding-left: 20px;
+
+			span{
+				@include mix.small($fz:50px,$ln:60px,$tf:none,$fw:300,$co:vars.$black-two);
+
+				@include mix.breakpoint(lg){
+		            @include mix.small($fz:40px,$ln:42px,$tf:none,$fw:300,$co:vars.$black-two);
+
+	}
+				&:after{
+					content: "+";
+					display: inline-block;
+				}
+			}
+			p{
+				margin-top: 15px;
+				@include mix.small($fz:16px,$ln:20px,$tf:uppercase,$fw:500,$co:vars.$border);
+			}
+
+			a{
+				display: inline-block;
+				margin-top: 10px;
+
+				i{
+					font-size: 60px;
+					line-height: 70px;
+					color: vars.$border;
+
+				}
+			}
+		}
+	}
+}
